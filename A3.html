@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Business Idea Creator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            width: 50%;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 80%;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        #result {
+            margin-top: 20px;
+            font-size: 18px;
+            color: green;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Business Idea Creator</h1>
+
+    <input type="text" id="industry" placeholder="Enter Industry">
+    <input type="text" id="audience" placeholder="Target Audience">
+    <input type="text" id="trend" placeholder="Market Trend">
+
+    <br>
+    <button onclick="generateIdea()">Generate Idea</button>
+
+    <div id="result"></div>
+</div>
+
+<script>
+function generateIdea() {
+    let industry = document.getElementById("industry").value;
+    let audience = document.getElementById("audience").value;
+    let trend = document.getElementById("trend").value;
+
+    let idea = `
+    <h3>Generated Business Idea</h3>
+    <p><b>Industry:</b> ${industry}</p>
+    <p><b>Target Audience:</b> ${audience}</p>
+    <p><b>Trend:</b> ${trend}</p>
+    <p><b>Idea:</b> Create an AI-powered platform in the ${industry} industry for ${audience} using ${trend} to solve real-world problems.</p>
+    `;
+
+    document.getElementById("result").innerHTML = idea;
+}
+</script>
+
+</body>
+</html>
